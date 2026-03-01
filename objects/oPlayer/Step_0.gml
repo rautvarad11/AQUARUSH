@@ -59,6 +59,18 @@ if keyboard_check(vk_right) {
     image_xscale = -1; // reset her sprite so she faces left
 	
 }
+if (place_meeting(x, y, oEle)){
+
+    room_restart() // restart the level
+
+}
+
+if (place_meeting(x, y, oAttack)){
+
+    room_restart() // restart the level
+
+}
+
 
 
 
